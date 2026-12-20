@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="polotno (1).png" alt="Descriptive alt text">
+  <img src="image.jpg" alt="Eatsuki">
 </p>
 
 <p align="center">
