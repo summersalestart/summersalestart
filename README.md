@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="path/to/your/image.png" alt="Descriptive alt text">
+  <img src="path/to/your/polotno (1).png" alt="Descriptive alt text">
 </p>
 
 ---
